@@ -1,7 +1,7 @@
-﻿{
-    "version":  "1.0.1.2",
-    "releaseTag":  "v1.0.1.2",
-    "asset":  "ControlHorario_v1.0.1.2.zip",
-    "sha256":  "23ffbe8fb1f12382d0d21febd64f8c31cd2c34818cc7f85105637a85ac0f0ab4",
-    "notes":  "Prueba portable del actualizador seguro"
+{
+    "version": "2.0.1.2",
+    "releaseTag": "v2.0.1.2",
+    "asset": "ControlHorario_v2.0.1.2.zip",
+    "sha256": "6c61e096b0f3e26c565a7cb4ea4d7c574f8afc041fb1bad28dfa4f45d9681b96",
+    "notes": "Cálculo unificado de jornada en Resumen y Detalle. Corrección de la exportación a Excel sin sustituir la configuración del cliente."
 }
